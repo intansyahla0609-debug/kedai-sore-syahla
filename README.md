@@ -1,7 +1,6 @@
 # Kasir Kedai Sore Syahla
 
-Aplikasi kasir PHP 8+ dan MySQL 8+ yang berkasnya dipisahkan per fungsi agar lebih mudah dipelajari.
-
+Aplikasi kasir PHP 8+ dan MySQL 8+.
 ## Menjalankan
 1. Import `database.sql` ke MySQL.
 2. Buka `app/config/database.php`, lalu sesuaikan nama database, username, dan kata sandi MySQL.
